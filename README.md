@@ -51,10 +51,12 @@ Maden mühendisliği altyapımı yazılım geliştirmeyle birleştiriyorum. CBS/
 
 <div align="center">
 
-<img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=mytsx&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" height="165" />
-<img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=mytsx&layout=compact&theme=github_dark&hide_border=true&langs_count=8" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mytsx&theme=github_dark" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mytsx&theme=github_dark" height="165" />
 
 <img src="https://streak-stats.demolab.com/?user=mytsx&theme=github-dark-blue&hide_border=true" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mytsx&theme=github_dark" />
 
 </div>
 
