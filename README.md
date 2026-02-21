@@ -47,16 +47,23 @@ Maden mühendisliği altyapımı yazılım geliştirmeyle birleştiriyorum. CBS/
 
 ---
 
+### Başarılar
+
+<div align="center">
+
+<img src="https://github-trophies.vercel.app/?username=mytsx&theme=darkhub&no-frame=true&column=6&margin-w=10" />
+
+</div>
+
+---
+
 ### GitHub İstatistikleri
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mytsx&theme=github_dark" height="165" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mytsx&theme=github_dark" height="165" />
-
 <img src="https://streak-stats.demolab.com/?user=mytsx&theme=github-dark-blue&hide_border=true" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mytsx&theme=github_dark" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mytsx&theme=github-dark&hide_border=true" />
 
 </div>
 
